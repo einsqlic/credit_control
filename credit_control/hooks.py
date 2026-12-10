@@ -28,3 +28,8 @@ fixtures = [
     {"dt": "Number Card", "filters": [["module", "=", "Credit Control"]]},
     {"dt": "Workspace", "filters": [["name", "=", "Credit Control"]]},
 ]
+
+doctype_js = {
+    "Customer": "public/js/customer_credit_ui.js",
+    "Sales Order": "public/js/sales_order_credit_ui.js",
+}
