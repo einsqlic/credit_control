@@ -6,14 +6,14 @@ from credit_control.utils.credit import get_customer_credit_position, get_paymen
 def execute(filters=None):
     filters = filters or {}
     columns = [
-        {"fieldname": "customer", "label": _("Customer"), "fieldtype": "Link", "options": "Customer", "width": 180},
-        {"fieldname": "credit_tier", "label": _("Credit Tier"), "fieldtype": "Link", "options": "Credit Tier", "width": 120},
-        {"fieldname": "credit_limit", "label": _("Credit Limit"), "fieldtype": "Currency", "width": 130},
-        {"fieldname": "outstanding", "label": _("Outstanding"), "fieldtype": "Currency", "width": 130},
-        {"fieldname": "open_orders", "label": _("Open Sales Orders"), "fieldtype": "Currency", "width": 140},
-        {"fieldname": "headroom", "label": _("Available Headroom"), "fieldtype": "Currency", "width": 140},
-        {"fieldname": "oldest_overdue", "label": _("Oldest Overdue (Days)"), "fieldtype": "Int", "width": 140},
-        {"fieldname": "lifetime_rating", "label": _("Payment Rating"), "fieldtype": "Data", "width": 130},
+        {"fieldname": "customer", "label": _("Customer"), "fieldtype": "Link", "options": "Customer", "width": 245},
+        {"fieldname": "credit_tier", "label": _("Credit Tier"), "fieldtype": "Link", "options": "Credit Tier", "width": 125},
+        {"fieldname": "credit_limit", "label": _("Credit Limit"), "fieldtype": "Currency", "width": 120},
+        {"fieldname": "outstanding", "label": _("Outstanding"), "fieldtype": "Currency", "width": 115},
+        {"fieldname": "open_orders", "label": _("Open Orders"), "fieldtype": "Currency", "width": 115},
+        {"fieldname": "headroom", "label": _("Headroom"), "fieldtype": "Currency", "width": 120},
+        {"fieldname": "oldest_overdue", "label": _("Overdue Days"), "fieldtype": "Int", "width": 135},
+        {"fieldname": "lifetime_rating", "label": _("Payment Rating"), "fieldtype": "Data", "width": 175},
         {"fieldname": "is_over_limit", "label": _("Over Limit"), "fieldtype": "Check", "hidden": 1},
     ]
 
